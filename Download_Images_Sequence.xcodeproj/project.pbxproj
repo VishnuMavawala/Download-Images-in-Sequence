@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		9292FD6C2F72B46300FF9117 /* ShowQuotation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShowQuotation.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9292FD6C2F72B46300FF9117 /* Download_Images_Sequence.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Download_Images_Sequence.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		9292FD6E2F72B46300FF9117 /* ShowQuotation */ = {
+		9292FD6E2F72B46300FF9117 /* Download_Images_Sequence */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ShowQuotation;
+			path = Download_Images_Sequence;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		9292FD632F72B46300FF9117 = {
 			isa = PBXGroup;
 			children = (
-				9292FD6E2F72B46300FF9117 /* ShowQuotation */,
+				9292FD6E2F72B46300FF9117 /* Download_Images_Sequence */,
 				9292FD6D2F72B46300FF9117 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		9292FD6D2F72B46300FF9117 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				9292FD6C2F72B46300FF9117 /* ShowQuotation.app */,
+				9292FD6C2F72B46300FF9117 /* Download_Images_Sequence.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		9292FD6B2F72B46300FF9117 /* ShowQuotation */ = {
+		9292FD6B2F72B46300FF9117 /* Download_Images_Sequence */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 9292FD772F72B46600FF9117 /* Build configuration list for PBXNativeTarget "ShowQuotation" */;
+			buildConfigurationList = 9292FD772F72B46600FF9117 /* Build configuration list for PBXNativeTarget "Download_Images_Sequence" */;
 			buildPhases = (
 				9292FD682F72B46300FF9117 /* Sources */,
 				9292FD692F72B46300FF9117 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				9292FD6E2F72B46300FF9117 /* ShowQuotation */,
+				9292FD6E2F72B46300FF9117 /* Download_Images_Sequence */,
 			);
-			name = ShowQuotation;
+			name = Download_Images_Sequence;
 			packageProductDependencies = (
 			);
 			productName = ShowQuotation;
-			productReference = 9292FD6C2F72B46300FF9117 /* ShowQuotation.app */;
+			productReference = 9292FD6C2F72B46300FF9117 /* Download_Images_Sequence.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 9292FD672F72B46300FF9117 /* Build configuration list for PBXProject "ShowQuotation" */;
+			buildConfigurationList = 9292FD672F72B46300FF9117 /* Build configuration list for PBXProject "Download_Images_Sequence" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				9292FD6B2F72B46300FF9117 /* ShowQuotation */,
+				9292FD6B2F72B46300FF9117 /* Download_Images_Sequence */,
 			);
 		};
 /* End PBXProject section */
@@ -309,7 +309,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		9292FD672F72B46300FF9117 /* Build configuration list for PBXProject "ShowQuotation" */ = {
+		9292FD672F72B46300FF9117 /* Build configuration list for PBXProject "Download_Images_Sequence" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				9292FD752F72B46600FF9117 /* Debug */,
@@ -318,7 +318,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		9292FD772F72B46600FF9117 /* Build configuration list for PBXNativeTarget "ShowQuotation" */ = {
+		9292FD772F72B46600FF9117 /* Build configuration list for PBXNativeTarget "Download_Images_Sequence" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				9292FD782F72B46600FF9117 /* Debug */,
